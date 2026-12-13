@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Trace | Student Login</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body bgcolor="#F3FAF6" text="#173D32">
+
+    <!-- HEADER AND LOGO -->
+    <table width="100%" bgcolor="#064E3B" cellpadding="10" cellspacing="0">
+        <tr>
+            <td bgcolor="#FFFFFF" width="230" align="center">
+                <img src="logo.png" alt="Campus Trace CT Logo" width="210">
+            </td>
+            <td align="right">
+                <font color="white" size="4"><b>STUDENT LOGIN</b></font>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <!-- LOGIN FORM -->
+    <center>
+        <table width="85%" bgcolor="#DDF5E7" cellpadding="22" cellspacing="0">
+            <tr>
+                <td align="center">
+                    <h1><font color="#064E3B">Welcome to Campus Trace</font></h1>
+                    <p>Login to report and find lost belongings on campus.</p>
+                    <img src="logo.png" alt="Campus Trace Logo" width="190">
+                    <br><br>
+
+                    <form id="loginForm" action="home.html" method="get">
+                        <table cellpadding="7">
+                            <tr>
+                                <td align="right"><label for="firstname"><b>First Name:</b></label></td>
+                                <td><input type="text" id="firstname" name="firstname" placeholder="Enter first name" required></td>
+                            </tr>
+                            <tr>
+                                <td align="right"><label for="lastname"><b>Last Name:</b></label></td>
+                                <td><input type="text" id="lastname" name="lastname" placeholder="Enter last name" required></td>
+                            </tr>
+                            <tr>
+                                <td align="right"><label for="regno"><b>Register Number:</b></label></td>
+                                <td><input type="text" id="regno" name="regno" placeholder="Enter register number" required></td>
+                            </tr>
+                            <tr>
+                                <td align="right"><label for="phone"><b>Phone Number:</b></label></td>
+                                <td><input type="tel" id="phone" name="phone" placeholder="Enter phone number" pattern="[0-9]{10}" maxlength="10" required></td>
+                            </tr>
+                            <tr>
+                                <td align="right"><label for="otp"><b>OTP Verification:</b></label></td>
+                                <td>
+                                    <input type="text" id="otp" name="otp" placeholder="Enter OTP" inputmode="numeric" maxlength="6" required>
+                                    <button type="button" id="sendOtpBtn" class="secondary-button">Send OTP</button>
+                                    <span id="otpMessage" class="helper">Request an OTP to continue. Demo mode displays the OTP on screen.</span>
+                                    <br><small>OTP sending and verification need a backend or service.</small>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align="right"><label for="password"><b>Password:</b></label></td>
+                                <td><input type="password" id="password" name="password" placeholder="Enter password" required></td>
+                            </tr>
+                        </table>
+                        <br>
+                        <input type="submit" value="Login to Campus Trace" class="primary-button">
+                        &nbsp;&nbsp;
+                        <input type="reset" value="Clear Form" class="secondary-button">
+                    </form>
+                    <p><small>Demo page: this HTML-only demo redirects to the homepage; real OTP verification and secure login require a backend.</small></p>
+
+                </td>
+            </tr>
+        </table>
+    </center>
+
+    <br><br>
+
+    <!-- FOOTER -->
+    <table width="100%" bgcolor="#064E3B" cellpadding="18">
+        <tr><td align="center">
+            <font color="white"><b>Campus Trace</b></font><br>
+            <font color="#D1FAE5">Trace it. Match it. Get it back.</font><br><br>
+            <font color="white" size="2">© 2026 Campus Trace | College Mini Project</font>
+        </td></tr>
+    </table>
+</body>
+</html>
